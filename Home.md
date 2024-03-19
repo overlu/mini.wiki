@@ -1,4 +1,4 @@
-Mini, 基于swoole4和php7.4的协程框架
+Mini, 基于swoole4和php7.4|php8的协程框架
 
 ```bash
  _______ _____ __   _ _____
